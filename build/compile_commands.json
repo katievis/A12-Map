@@ -1,0 +1,32 @@
+[
+{
+  "directory": "C:/Users/katie/A12-Map/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe   -g -std=gnu++17 -o CMakeFiles\\test_runner.dir\\test.cpp.obj -c C:\\Users\\katie\\A12-Map\\test.cpp",
+  "file": "C:/Users/katie/A12-Map/test.cpp",
+  "output": "CMakeFiles/test_runner.dir/test.cpp.obj"
+},
+{
+  "directory": "C:/Users/katie/A12-Map/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe   -g -std=gnu++17 -o CMakeFiles\\test_runner.dir\\box_optimizer.cpp.obj -c C:\\Users\\katie\\A12-Map\\box_optimizer.cpp",
+  "file": "C:/Users/katie/A12-Map/box_optimizer.cpp",
+  "output": "CMakeFiles/test_runner.dir/box_optimizer.cpp.obj"
+},
+{
+  "directory": "C:/Users/katie/A12-Map/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe   -g -std=gnu++17 -o CMakeFiles\\test_runner.dir\\cart_analysis.cpp.obj -c C:\\Users\\katie\\A12-Map\\cart_analysis.cpp",
+  "file": "C:/Users/katie/A12-Map/cart_analysis.cpp",
+  "output": "CMakeFiles/test_runner.dir/cart_analysis.cpp.obj"
+},
+{
+  "directory": "C:/Users/katie/A12-Map/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe   -g -std=gnu++17 -o CMakeFiles\\test_runner.dir\\customer_loyalty.cpp.obj -c C:\\Users\\katie\\A12-Map\\customer_loyalty.cpp",
+  "file": "C:/Users/katie/A12-Map/customer_loyalty.cpp",
+  "output": "CMakeFiles/test_runner.dir/customer_loyalty.cpp.obj"
+},
+{
+  "directory": "C:/Users/katie/A12-Map/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe   -g -std=gnu++17 -o CMakeFiles\\test_runner.dir\\api_monitor.cpp.obj -c C:\\Users\\katie\\A12-Map\\api_monitor.cpp",
+  "file": "C:/Users/katie/A12-Map/api_monitor.cpp",
+  "output": "CMakeFiles/test_runner.dir/api_monitor.cpp.obj"
+}
+]
